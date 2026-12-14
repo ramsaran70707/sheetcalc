@@ -1,0 +1,16 @@
+{
+  "name": "sheetcalc",
+  "version": "1.0.0",
+  "description": "A spreadsheet in the browser: formula parser, dependency graph with incremental recalculation, cycle detection, undo/redo",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node --test",
+    "start": "tsc -p . && npx --yes serve -l 5173 ."
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT"
+}
